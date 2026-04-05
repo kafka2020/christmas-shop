@@ -1,0 +1,25 @@
+.hero__container,
+.about__container,
+.slider__subtitle,
+.slider__title,
+.best__container,
+.cta__container {
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
+
+.hero {
+  /* Цвет — в background-color, он всегда снизу */
+  background-color: var(--color-primary);
+
+  /* Изображения поверх цвета (первое — самый верхний слой) */
+  background-image:
+    url('../img/bg-ball.png'),
+    url('../img/bg-snow.png');
+
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+
+  padding: 120px 20px;
+}
