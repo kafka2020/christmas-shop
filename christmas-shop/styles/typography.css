@@ -29,6 +29,7 @@ h3 {
 }
 
 h4,
+.logo__text,
 .menu__item,
 .button--primary {
   font-family: 'Montserrat', sans-serif;
