@@ -3,9 +3,9 @@
   --color-primary-10: color-mix(in srgb, #FF4646 10%, transparent);
   --color-dark: #181C29;
 
-  --color-static-white: #FFFFFF;
-  --color-static-white-40: color-mix(in srgb, #FFFFFF 40%, transparent);
-  --color-static-white-20: color-mix(in srgb, #FFFFFF 20%, transparent);
+  --color-white: #FFFFFF;
+  --color-white-40: color-mix(in srgb, #FFFFFF 40%, transparent);
+  --color-white-20: color-mix(in srgb, #FFFFFF 20%, transparent);
 
   --tag-purple: #4361FF;
   --tag-pink: #FF43F7;
@@ -18,6 +18,6 @@
   --tablet-width: 768px;
   --mobile-width: 380px;
 
-  --default_radius: 20px;
-
+  --radius-big: 20px;
+  --radius-small: 12px;
 }

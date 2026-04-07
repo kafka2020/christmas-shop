@@ -1,0 +1,7 @@
+.button--primary {
+  padding: 20px 32px;
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  border: none;
+  border-radius: var(--radius-big );
+}
