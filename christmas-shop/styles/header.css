@@ -1,0 +1,81 @@
+.header {
+  padding: 12px 82px;
+  background-color: var(--color-white);
+}
+
+.header__container {
+  display: flex;
+  max-width: var(--content-width);
+  /* Центрирует контейнер по горизонтали */
+  margin: 0 auto;
+
+  /* Выравнивает лого и меню по центру по вертикали */
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  /* Центрирует иконку и текст по вертикали */
+  /* Отступы внутри кликабельной зоны лого*/
+  padding: 8px 20px;
+  align-items: center;
+  gap: 8px;
+
+  /* Меняет курсор на pointer.
+     <a> делает это автоматически, но явное указание защищает
+     если тег когда-нибудь сменится на <div> */
+  cursor: pointer;
+}
+
+.logo__image {
+  /* Запрещает иконке сжиматься если места в строке мало */
+  flex-shrink: 0;
+  /* Вписывает картинку в заданные размеры без искажений */
+  object-fit: contain;
+}
+
+.menu__list {
+  display: flex;
+  /* Выравнивает пункты по вертикали */
+  align-items: center;
+  gap: 8px;
+}
+
+.menu__link {
+  /* Делает ссылку блочной — иначе padding не растянет
+     кликабельную зону, а будет работать только вокруг текста */
+  display: block;
+  /* Отступы внутри кликабельной зоны */
+  padding: 12px 20px;
+  color: var(--color-dark);
+  /* Скругление фона при hover и для активного пункта.*/
+  border-radius: var(--radius-small);
+  /* Плавный переход цвета текста и фона при hover */
+  transition: color 0.25s, background-color 0.25s;
+  /* Запрещает тексту переноситься на новую строку */
+  white-space: nowrap;
+}
+
+.menu__link:hover {
+  /* Цвет текста при hover*/
+  color: var(--color-primary);
+  background-color: var(--color-primary-10);
+}
+
+/* Активный пункт меню (текущая страница) */
+.menu__link--active {
+  color: var(--color-primary);
+  background-color: var(--color-primary-10);
+}
+
+/* Сбрасываем hover для активного пункта — он не должен меняться */
+.menu__link--active:hover {
+  color: var(--color-primary);
+  background-color: var(--color-primary-10);
+}
+
+/* Бургер-кнопка скрыта сейчас. */
+.header__burger {
+  display: none;
+}
