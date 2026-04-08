@@ -1,3 +1,7 @@
+button {
+  cursor: pointer;
+}
+
 .button--primary {
   padding: 20px 32px;
   background-color: var(--color-dark);
