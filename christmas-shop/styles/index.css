@@ -20,6 +20,25 @@
   background-size: cover, cover;
   background-position: center, center;
   background-repeat: no-repeat, no-repeat;
+  border-radius: var(--radius-big) var(--radius-big) 0 0; /* только сверху */
+}
 
-  padding: 120px 20px;
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--color-white);
+}
+
+.hero__container {
+  padding: 120px 0;
+  display: flex;
+  flex-direction: column;    /* элементы друг под другом */
+  align-items: center;       /* центр по горизонтали */
+  text-align: center;        /* текст внутри <p>, <h1> тоже по центру */
+  gap: 12px;                 /* отступы между элементами */
+}
+
+.hero__title {
+  max-width: 429px;
 }
