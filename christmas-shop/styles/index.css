@@ -21,9 +21,7 @@
   background-position: center, center;
   background-repeat: no-repeat, no-repeat;
   border-radius: var(--radius-big) var(--radius-big) 0 0; /* только сверху */
-}
 
-.hero {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -41,4 +39,55 @@
 
 .hero__title {
   max-width: 429px;
+}
+
+.about {
+  padding: 60px 82px;
+  justify-content: center;
+  align-items: center;
+
+  background-color: var(--color-primary);
+  background-image: url('../img/bg-snow.png');
+
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+
+
+}
+
+.about__container {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  align-items: stretch;
+  justify-content: space-between;
+  background-color: var(--color-white);
+  border-radius: var(--radius-big);
+}
+
+.about__text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-basis: 50%;
+  gap: 20px;
+  text-align: left;
+}
+
+.about__media {
+  flex-basis: 50%;
+}
+
+.about__image {
+  border-radius: var(--radius-big);
+}
+
+.about__heading,
+.about__description {
+  max-width: 426px;
+}
+
+.about__subtitle {
+  color: var(--color-primary);
 }
