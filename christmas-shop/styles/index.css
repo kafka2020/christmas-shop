@@ -87,8 +87,10 @@
 .about__heading,
 .about__description {
   max-width: 426px;
+  padding-left: 60px;
 }
 
 .about__subtitle {
   color: var(--color-primary);
+  padding-left: 60px;
 }
