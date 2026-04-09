@@ -43,8 +43,8 @@
 
 .about {
   padding: 60px 82px;
-  justify-content: center;
-  align-items: center;
+  /* justify-content: center;
+  align-items: center; */
 
   background-color: var(--color-primary);
   background-image: url('../img/bg-snow.png');
@@ -93,4 +93,105 @@
 .about__subtitle {
   color: var(--color-primary);
   padding-left: 60px;
+}
+
+.slider {
+  padding: 60px 0px 60px 82px;
+
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--color-primary);
+  background-image: url('../img/bg-snow.png');
+
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+
+  color: var(--color-white);
+}
+
+.slider__subtitle {
+  padding-bottom: 12px;
+}
+
+.slider__title {
+  padding-bottom: 20px;
+}
+
+.slider__container {
+  overflow: hidden; /* прячет лишнее */
+  display: flex;
+  flex-direction: column;
+}
+
+.slider__wrapper {
+  padding-bottom: 20px;
+  display: flex;
+  transition: transform 0.4s ease; /* плавный сдвиг */
+  gap: 20px; /* отступы между слайдами */
+}
+
+.slider__slide {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0; /* обязательно, иначе слайды сожмутся */
+  gap: 20px;
+}
+
+/* Текстовый слой — ширина по содержимому */
+.slider__text {
+  flex-shrink: 0;
+  white-space: nowrap; /* текст в одну строку, ширина динамическая */
+}
+
+/* Контейнер картинки — фиксированный */
+.slider__image-box {
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+  border-radius: 20px;
+  overflow: hidden; /* чтобы img не вылезал за border-radius */
+}
+
+.slider__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* заполняет весь контейнер */
+}
+
+.slider__buttons {
+  padding-right: 82px;
+  align-self: flex-end; /* только кнопки прижаты вправо */
+  display: flex;
+  gap: 20px;
+}
+
+/* Кнопки */
+.slider__button {
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  flex-shrink: 0;
+  background-color: transparent; /* прозрачность кнопки */
+  border: none;
+  border-radius: var(--radius-big);
+  color: var(--color-white); /* цвет иконки по умолчанию */
+  cursor: pointer;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.slider__button:hover {
+  background-color: var(--color-white); /* новый цвет */
+  color: var(--color-primary); /* меняет stroke у SVG через currentColor */
+}
+
+/* Задизейбленная кнопка */
+.slider__button:disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.slider__button-icon {
+  pointer-events: none; /* чтобы клик срабатывал на кнопку, а не на иконку внутри */
 }
