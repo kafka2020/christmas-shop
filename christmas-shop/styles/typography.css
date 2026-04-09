@@ -19,7 +19,9 @@ h2,
   text-transform: uppercase;
 }
 
-h3 {
+h3,
+.best__name,
+.timer__number {
   font-family: 'Montserrat', sans-serif;
   font-size: 16px;
   font-weight: 600;
@@ -31,6 +33,8 @@ h3 {
 h4,
 .logo__text,
 .menu__item,
+.best__category,
+.timer__label,
 .button--primary {
   font-family: 'Montserrat', sans-serif;
   font-size: 12px;
