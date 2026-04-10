@@ -178,6 +178,7 @@
   border-radius: var(--radius-big);
   color: var(--color-white); /* цвет иконки по умолчанию */
   cursor: pointer;
+  overflow: hidden; /* чтобы ограничить зону клика */
   transition: color 0.3s ease, background-color 0.3s ease;
 }
 
@@ -194,4 +195,38 @@
 
 .slider__button-icon {
   pointer-events: none; /* чтобы клик срабатывал на кнопку, а не на иконку внутри */
+}
+
+.best {
+  padding: 60px 82px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-primary);
+  background-image: url('../img/bg-snow.png');
+
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+
+  color: var(--color-white);
+}
+
+.best__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.best__subtitle {
+  padding-bottom: 12px;
+}
+
+.best__heading {
+  padding-bottom: 20px;
+}
+
+.best__gifts {
+  display: flex;
+  gap: 12px;
 }
