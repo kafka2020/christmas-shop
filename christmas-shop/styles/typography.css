@@ -10,7 +10,8 @@ h1 {
 }
 
 h2,
-.footer__info {
+.footer__info,
+.timer__number {
   font-family: 'Montserrat', sans-serif;
   font-size: 24px;
   font-weight: 600;
@@ -20,8 +21,7 @@ h2,
 }
 
 h3,
-.best__name,
-.timer__number {
+.best__name {
   font-family: 'Montserrat', sans-serif;
   font-size: 16px;
   font-weight: 600;

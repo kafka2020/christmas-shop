@@ -3,9 +3,16 @@ button {
 }
 
 .button--primary {
-  padding: 20px 32px;
+  width: 235px;
+  height: 56px;
   background-color: var(--color-dark);
   color: var(--color-white);
   border: none;
   border-radius: var(--radius-big );
+  transition: color 0.3s ease, background-color 0.3s ease-out;
+}
+
+.button--primary:hover {
+  background-color: var(--color-white);
+  color: var(--color-dark);
 }

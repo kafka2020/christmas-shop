@@ -38,7 +38,7 @@
 }
 
 .hero__title {
-  max-width: 429px;
+  max-width: 426px;
 }
 
 .about {
@@ -178,6 +178,7 @@
   border-radius: var(--radius-big);
   color: var(--color-white); /* цвет иконки по умолчанию */
   cursor: pointer;
+  overflow: hidden; /* чтобы ограничить зону клика */
   transition: color 0.3s ease, background-color 0.3s ease;
 }
 
@@ -194,4 +195,98 @@
 
 .slider__button-icon {
   pointer-events: none; /* чтобы клик срабатывал на кнопку, а не на иконку внутри */
+}
+
+.best {
+  padding: 60px 82px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-primary);
+  background-image: url('../img/bg-snow.png');
+
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+
+  color: var(--color-white);
+}
+
+.best__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.best__subtitle {
+  padding-bottom: 12px;
+}
+
+.best__heading {
+  padding-bottom: 20px;
+}
+
+.best__gifts {
+  display: flex;
+  gap: 12px;
+}
+
+.cta {
+  padding: 60px 82px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  background-color: var(--color-primary);
+  background-image:
+    url('../img/bg-snow.png'),
+    url('../img/bg-forest.png');
+
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+
+  color: var(--color-white);
+}
+
+.cta__container {
+  padding: 120px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.cta__content {
+  max-width: 426px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.cta__timer {
+  padding: 8px 12px 12px;
+  display: flex;
+  background-color: var(--color-white-40);
+  border-radius: var(--radius-big);
+}
+
+.timer__box {
+  width: 80px;
+  height: 52px;
+  position: relative; /* нужно для позиционирования псевдоэлемента */
+}
+
+.timer__box:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 20px;
+  background-color: var(--color-white-40);
 }

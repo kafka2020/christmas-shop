@@ -7,9 +7,9 @@
   --color-white-40: color-mix(in srgb, #FFFFFF 40%, transparent);
   --color-white-20: color-mix(in srgb, #FFFFFF 20%, transparent);
 
-  --tag-purple: #4361FF;
-  --tag-pink: #FF43F7;
-  --tag-green: #06A44F;
+  --color-category-harmony: #FF43F7;
+  --color-category-health: #06A44F;
+  --color-category-work: #4361FF;
 
   --content-background: #ECF3F8;
   --overlay: color-mix(in srgb, #181C29 80%, transparent);
