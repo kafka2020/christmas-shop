@@ -25,6 +25,11 @@
   gap: 12px;
   background-color: var(--content-background);
   border-radius: var(--radius-big);
+  transition: color 0.25s ease;
+}
+
+.footer__item:hover {
+  color: var(--color-primary);
 }
 
 .footer__socials {
@@ -42,6 +47,15 @@
   justify-content: center;
 }
 
+.footer__social-icon svg path {
+  stroke: #181C29;
+  transition: stroke 0.25s ease;
+}
+
+.footer__social-link:hover .footer__social-icon svg path {
+  stroke: var(--color-primary);
+}
+
  .footer__social-icon {
   display: block;
   cursor: pointer;
@@ -52,4 +66,9 @@
  .footer__credit {
   display: inline-block;
   margin-top: 12px;
+  transition: color 0.25s ease;
+ }
+
+ .footer__credit:hover {
+  color: var(--color-primary);
  }

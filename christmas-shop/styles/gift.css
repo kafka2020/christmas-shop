@@ -7,6 +7,7 @@
   flex-direction: column;
   background-color: var(--content-background);
   cursor: pointer;
+  transition: color 0.25s;
 }
 
 .gift__image-box {
@@ -48,6 +49,7 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var( --color-dark);
+  transition: color 0.25s ease;
 }
 
 .gift__category--work {
@@ -62,3 +64,6 @@
   color: var(--color-category-harmony);
 }
 
+.gift:hover .gift__name {
+  color: var(--color-primary);
+}
