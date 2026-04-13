@@ -1,0 +1,27 @@
+.catalog {
+  background-color: var(--color-primary);
+  border-radius: var(--radius-big) var(--radius-big) 0 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.catalog__text {
+  padding-top: 60px;
+  background-image: url(../img/bg-garland.png);
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+}
+
+.catalog__title {
+  max-width: 426px;
+  margin: 0 auto 20px;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.catalog__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
