@@ -16,3 +16,20 @@ button {
   background-color: var(--color-white);
   color: var(--color-dark);
 }
+
+.catalog__filter {
+  padding: 12px 20px;
+  background-color: transparent; /* Полностью прозрачный фон */
+  color: var(--color-white);
+  border: none;
+  border-radius: var(--radius-small);
+  transition: color 0.3s ease, background-color 0.3s ease-out;
+}
+
+.catalog__filter--active {
+  background-color: var(--color-white-20);
+}
+
+.catalog__filter:hover {
+  background-color: var(--color-white-20);
+}
