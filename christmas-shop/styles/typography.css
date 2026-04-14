@@ -36,7 +36,8 @@ h4,
 .menu__item,
 .best__category,
 .timer__label,
-.button--primary {
+.button--primary,
+.catalog__filter {
   font-family: 'Montserrat', sans-serif;
   font-size: 12px;
   font-weight: 600;
