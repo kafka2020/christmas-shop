@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gifts</title>
   <link rel="stylesheet" href="styles/gifts.css">
+  <link rel="stylesheet" href="styles/interactive.css">
 </head>
 <body>
   <header class="header">
@@ -29,6 +30,9 @@
           </li>
         </ul>
       </nav>
+      <button class="header__burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+      </button>
     </div>
   </header>
 
@@ -214,5 +218,13 @@
       </div>
     </div>
   </footer>
+  <button class="up-button" aria-label="Scroll to top">↑</button>
+
+  <script src="js/data.js"></script>
+  <script src="js/burger.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/up-button.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
