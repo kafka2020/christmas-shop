@@ -72,3 +72,13 @@
  .footer__credit:hover {
   color: var(--color-primary);
  }
+
+ @media (max-width: 1112px) {
+  .footer__content {
+    flex-direction: column;
+  }
+
+  .footer__item {
+    width: 100%;
+  }
+}
